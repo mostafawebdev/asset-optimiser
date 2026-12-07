@@ -1,0 +1,30 @@
+{
+    "name": "mostafaweb/asset-optimiser",
+    "description": "Resize images, convert them to WebP or AVIF and write cache-busting filenames, from the command line.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2",
+        "ext-gd": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "AssetOptimiser\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "AssetOptimiser\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "fixtures": "php tests/Fixtures/generate.php"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
